@@ -47,6 +47,7 @@ export const ARTICLE_PHOTOS = {
   'logic-pro-creator-studio-or-buy': ['desk-dark-mouse'],
   'native-instruments-sounds-commercial-use': ['synth-knobs-mono'],
   'ableton-live-export-stems-mixing-engineer': ['patch-cables'],
+  'reaper-discounted-or-commercial-licence': ['desk-lamp-clock'],
 
   // Rights, licensing and releasing
   'ai-voice-cloning-rules': ['vocal-mic-mono', 'mic-popfilter', 'headphones-black'],
@@ -57,7 +58,7 @@ export const ARTICLE_PHOTOS = {
 /** Unused files sitting in public/img, waiting for the next article. */
 export const SPARE = [
   'guitar-amp-mini', 'pedal-red', 'guitar-pedalboard', 'amp-stack', 'pedals-bokeh',
-  'pedalboard-feet', 'pedal-green', 'pedal-shop', 'desk-lamp-clock',
+  'pedalboard-feet', 'pedal-green', 'pedal-shop',
   'console-purple',
   'console-hand',
   // Added 17 November 2026, see CREDITS.txt
