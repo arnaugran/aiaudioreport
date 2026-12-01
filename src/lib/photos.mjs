@@ -48,6 +48,7 @@ export const ARTICLE_PHOTOS = {
   'native-instruments-sounds-commercial-use': ['synth-knobs-mono'],
   'ableton-live-export-stems-mixing-engineer': ['patch-cables'],
   'reaper-discounted-or-commercial-licence': ['desk-lamp-clock'],
+  'ableton-live-packs-commercial-use': ['hands-keys'],
 
   // Rights, licensing and releasing
   'ai-voice-cloning-rules': ['vocal-mic-mono', 'mic-popfilter', 'headphones-black'],
@@ -62,7 +63,7 @@ export const SPARE = [
   'console-purple',
   'console-hand',
   // Added 17 November 2026, see CREDITS.txt
-  'turntable-stylus', 'vinyl-sleeves', 'guitars-room', 'turntable-blue', 'studio-dark-wall', 'mic-boom-arm', 'guitar-wall', 'mic-screen-blur', 'condenser-mic-dark', 'vinyl-red', 'modular-wires', 'synth-stack', 'interface-cables', 'hands-keys', 'interface-xlr', 'keys-vintage', 'rack-modules', 'modular-rack-bokeh'
+  'turntable-stylus', 'vinyl-sleeves', 'guitars-room', 'turntable-blue', 'studio-dark-wall', 'mic-boom-arm', 'guitar-wall', 'mic-screen-blur', 'condenser-mic-dark', 'vinyl-red', 'modular-wires', 'synth-stack', 'interface-cables', 'interface-xlr', 'keys-vintage', 'rack-modules', 'modular-rack-bokeh'
 ];
 
 // Enforced at build time. If two articles are ever given the same picture the
