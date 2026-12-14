@@ -49,6 +49,7 @@ export const ARTICLE_PHOTOS = {
   'ableton-live-export-stems-mixing-engineer': ['patch-cables'],
   'reaper-discounted-or-commercial-licence': ['desk-lamp-clock'],
   'ableton-live-packs-commercial-use': ['hands-keys'],
+  'logic-pro-mastering-assistant-settings': ['console-hand'],
 
   // Rights, licensing and releasing
   'ai-voice-cloning-rules': ['vocal-mic-mono', 'mic-popfilter', 'headphones-black'],
@@ -61,7 +62,6 @@ export const SPARE = [
   'guitar-amp-mini', 'pedal-red', 'guitar-pedalboard', 'amp-stack', 'pedals-bokeh',
   'pedalboard-feet', 'pedal-green', 'pedal-shop',
   'console-purple',
-  'console-hand',
   // Added 17 November 2026, see CREDITS.txt
   'turntable-stylus', 'vinyl-sleeves', 'guitars-room', 'turntable-blue', 'studio-dark-wall', 'mic-boom-arm', 'guitar-wall', 'mic-screen-blur', 'condenser-mic-dark', 'vinyl-red', 'modular-wires', 'synth-stack', 'interface-cables', 'interface-xlr', 'keys-vintage', 'rack-modules', 'modular-rack-bokeh'
 ];
