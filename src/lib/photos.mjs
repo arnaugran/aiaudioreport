@@ -51,6 +51,7 @@ export const ARTICLE_PHOTOS = {
   'ableton-live-packs-commercial-use': ['hands-keys'],
   'logic-pro-mastering-assistant-settings': ['console-hand'],
   'waves-update-plan-expired': ['rack-modules'],
+  'fl-studio-samples-commercial-use': ['synth-stack'],
 
   // Rights, licensing and releasing
   'ai-voice-cloning-rules': ['vocal-mic-mono', 'mic-popfilter', 'headphones-black'],
@@ -64,7 +65,7 @@ export const SPARE = [
   'pedalboard-feet', 'pedal-green', 'pedal-shop',
   'console-purple',
   // Added 17 November 2026, see CREDITS.txt
-  'turntable-stylus', 'vinyl-sleeves', 'guitars-room', 'turntable-blue', 'studio-dark-wall', 'mic-boom-arm', 'guitar-wall', 'mic-screen-blur', 'condenser-mic-dark', 'vinyl-red', 'modular-wires', 'synth-stack', 'interface-cables', 'interface-xlr', 'keys-vintage', 'modular-rack-bokeh'
+  'turntable-stylus', 'vinyl-sleeves', 'guitars-room', 'turntable-blue', 'studio-dark-wall', 'mic-boom-arm', 'guitar-wall', 'mic-screen-blur', 'condenser-mic-dark', 'vinyl-red', 'modular-wires', 'interface-cables', 'interface-xlr', 'keys-vintage', 'modular-rack-bokeh'
 ];
 
 // Enforced at build time. If two articles are ever given the same picture the
